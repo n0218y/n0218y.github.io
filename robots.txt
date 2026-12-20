@@ -1,0 +1,32 @@
+# 좋은이웃교회(오산 수청동) 공개 안내 페이지 — 검색엔진과 AI 검색 모두 허용
+# 이 페이지는 공개 안내용 정적 페이지이므로 모든 로봇의 접근을 허용합니다.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+# 배포 주소: https://n0218y.github.io/ (GitHub Pages 사용자 사이트 저장소 n0218y.github.io)
+Sitemap: https://n0218y.github.io/sitemap.xml
